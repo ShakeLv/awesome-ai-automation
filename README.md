@@ -60,6 +60,7 @@ For automations where the "logic" is a language model — routing, drafting, ext
 The hottest corner of automation: agents that operate real web pages via vision and/or the DOM.
 
 - **[browser-use](https://github.com/browser-use/browser-use)** ![](https://img.shields.io/github/stars/browser-use/browser-use?style=flat&label=%E2%AD%90&color=444) — Make any website usable by an AI agent. Currently the most-starred AI browser-automation project and a top-100 GitHub repo.
+- **[Keel](https://github.com/KeelDev-tech/keel)** ![](https://img.shields.io/github/stars/KeelDev-tech/keel?style=flat&label=%E2%AD%90&color=444) — Open-core job-application autopilot with a truthfulness contract: it only ever claims what you tell it is true.
 - **[Skyvern](https://github.com/Skyvern-AI/skyvern)** ![](https://img.shields.io/github/stars/Skyvern-AI/skyvern?style=flat&label=%E2%AD%90&color=444) — Vision-first browser automation that navigates portals it has never seen; strong on forms and workflows.
 - **[Stagehand](https://github.com/browserbase/stagehand)** ![](https://img.shields.io/github/stars/browserbase/stagehand?style=flat&label=%E2%AD%90&color=444) — Add a few AI-driven `act`/`extract` calls on top of Playwright without giving up deterministic control.
 
